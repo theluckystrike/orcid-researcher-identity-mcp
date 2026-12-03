@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/orcid-researcher-identity-mcp",
+  "title": "ORCID Researcher Identity MCP",
+  "description": "Live ORCID v3.0 researcher search, profiles, scholarly works, employments, and funding.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/orcid-researcher-identity-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/orcid-researcher-identity-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://orcid-researcher-identity-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
